@@ -19,7 +19,7 @@
 🏆 Achievements:
 - Finalist at NIT Pragyan AI Hackathon
 - Finalist at Project Morpheus Hackathon
-- Solved 450+ LeetCode Problems
+- Solved 600+ LeetCode Problems
 - CodeChef 3★
 
 🚀 Projects:
