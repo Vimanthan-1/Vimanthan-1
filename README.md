@@ -35,8 +35,8 @@
   <sub>JavaScript</sub>
 - `MSN-02` **[Agentic-Medical-Analyser](https://github.com/Vimanthan-1/Agentic-Medical-Analyser)**  
   <sub>Python</sub>
-- `MSN-03` **[Rust](https://github.com/Vimanthan-1/Rust)**  
-  <sub>Rust</sub>
+- `MSN-03` **[Grid-Cast](https://github.com/Vimanthan-1/Grid-Cast)**  
+  <sub>GridCast is a predictive energy optimization and multi-asset demand flexibility platform for commercial buildings. It forecasts a building's next-day hourly electricity/energy load and co-optimizes shiftable loads (such as chiller cooling plants and EV fleet charging stations) under Time-of-Use (ToU) tariffs and joint peak power caps using Google OR-Tools CBC Mixed-Integer Linear Programming (MILP).</sub>
 - `MSN-04` **[carboniq-](https://github.com/PR-1301/carboniq-)** · CarbonIQ is an automated, AI-driven corporate carbon accounting platform tailored for Indian Small and Medium Enterprises (SMEs) and their value chain partners. It bridges the gap between unstructured business documentation (utility bills, fuel receipts, logistics invoices, waste reports) and rigorous greenhouse gas reporting standards  
   <sub>JavaScript</sub>
 
