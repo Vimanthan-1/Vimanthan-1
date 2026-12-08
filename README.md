@@ -29,6 +29,25 @@
 
 </details>
 
+#### Contribution Skyline
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-singularity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-singularity-light.svg">
+  <img alt="3d contribution graph" src="./profile-3d-contrib/profile-singularity-dark.svg" width="100%">
+</picture>
+</p>
+
+<details>
+<summary><sub>What these towers mean</sub></summary>
+
+- **Tall** weeks = pairing on greenfield work
+- **Flat** stretches = vacations or deep-research weeks
+- **Spiky** weekends = side projects · [linkedin.com/in/vimanthan](https://www.linkedin.com/in/vimanthan)
+
+</details>
+
 #### Flight log
 
 - `MSN-01` **[APAAR-ID](https://github.com/Vimanthan-1/APAAR-ID)**  
